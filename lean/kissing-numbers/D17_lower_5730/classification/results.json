@@ -1,0 +1,189 @@
+{
+ "data_checks": {
+  "cohn_li_check": {
+   "rows": 5730,
+   "norms": [
+    72
+   ],
+   "max_ip": 36,
+   "distinct": 5730
+  },
+  "rebuilt_check": {
+   "rows": 5730,
+   "norms": [
+    72
+   ],
+   "max_ip": 36,
+   "distinct": 5730
+  },
+  "shared_rows": 5410,
+  "core_size": 5346,
+  "core_identical": true,
+  "sym_diff": 640,
+  "diffs_all_in_block": true
+ },
+ "admissible_plus": 1024,
+ "admissible_minus": 1024,
+ "admissible_sets_identical": true,
+ "admissible_set_is_linear_code_K": true,
+ "K_weight_distribution": {
+  "0": 1,
+  "4": 60,
+  "6": 256,
+  "8": 390,
+  "10": 256,
+  "12": 60,
+  "16": 1
+ },
+ "block_rule": "same height: ip=72-8d, compatible iff d>=5; opposite heights: ip=56-8d, compatible iff d>=3 (verified on 40000 random pairs); inside K all nonzero distances are >=4 and even, so: same height <=> distance != 4, opposite heights <=> patterns distinct",
+ "lp": {
+  "alpha_upper_bound": 192,
+  "certificate_support_chars": 1002,
+  "zero_chars_T": 22,
+  "extra_forbidden_differences": 452,
+  "H0_size": 32,
+  "H0_weight_distribution": {
+   "0": 1,
+   "8": 30,
+   "16": 1
+  }
+ },
+ "quotient_graph": {
+  "vertices": 32,
+  "degree": 15
+ },
+ "max_independent_sets_per_height": 32,
+ "independent_7_coset_sets": 0,
+ "all_max_sets_are_translates_of_one": true,
+ "valid_PN_pairs": 512,
+ "cohn_li_PN_cosets": [
+  [
+   0,
+   7,
+   9,
+   19,
+   21,
+   24
+  ],
+  [
+   3,
+   5,
+   8,
+   16,
+   23,
+   25
+  ]
+ ],
+ "rebuilt_PN_cosets": [
+  [
+   0,
+   6,
+   11,
+   19,
+   20,
+   26
+  ],
+  [
+   1,
+   7,
+   10,
+   18,
+   21,
+   27
+  ]
+ ],
+ "G_order": 23592960,
+ "G_structure": "11520 coordinate permutations x 1024 sign vectors (= K) x e in {+1,-1}; contains -I",
+ "orbits": [
+  {
+   "index": 0,
+   "size": 480,
+   "stabiliser_order": 49152,
+   "rep": [
+    [
+     0,
+     6,
+     11,
+     19,
+     20,
+     26
+    ],
+    [
+     1,
+     7,
+     10,
+     18,
+     21,
+     27
+    ]
+   ],
+   "global_ip_distribution": {
+    "-72": 2673,
+    "-56": 192,
+    "-40": 2816,
+    "-36": 942720,
+    "-24": 53632,
+    "-18": 3440640,
+    "-12": 804864,
+    "-8": 32256,
+    "0": 5868000,
+    "8": 12928,
+    "12": 804864,
+    "18": 3440640,
+    "24": 64640,
+    "36": 942720
+   },
+   "per_vector_histogram_classes": 6,
+   "per_vector_invariant_hash": "8508378e43af566f"
+  },
+  {
+   "index": 1,
+   "size": 32,
+   "stabiliser_order": 737280,
+   "rep": [
+    [
+     0,
+     6,
+     11,
+     19,
+     20,
+     26
+    ],
+    [
+     3,
+     4,
+     10,
+     16,
+     22,
+     27
+    ]
+   ],
+   "global_ip_distribution": {
+    "-72": 2673,
+    "-56": 192,
+    "-40": 3840,
+    "-36": 942720,
+    "-24": 49536,
+    "-18": 3440640,
+    "-12": 804864,
+    "-8": 38400,
+    "0": 5868000,
+    "8": 8832,
+    "12": 804864,
+    "18": 3440640,
+    "24": 65664,
+    "36": 942720
+   },
+   "per_vector_histogram_classes": 5,
+   "per_vector_invariant_hash": "2858a54d78c88a1d"
+  }
+ ],
+ "cohn_li_file_orbit": 1,
+ "rebuilt_file_orbit": 0,
+ "file_invariant_hashes": {
+  "cohn_li": "2858a54d78c88a1d",
+  "rebuilt": "8508378e43af566f"
+ },
+ "invariant_classes": 2,
+ "conclusion": "exactly 2 up to isometry (within this construction)"
+}
