@@ -1,0 +1,16 @@
+{
+ "table": "kissing-numbers", "item": "12-lower", "builds_on": "mx4kv43i-owgtas",
+ "code_ref_commit": "4d20b95609991888385ef1808daedf35c0744861", "posted": "2026-12-01",
+ "ids": {
+  "KN12_V": "mx4ov3pc-de8jn9", "KN12_D00": "mx4ov581-kp7liz", "KN12_D01": "mx4ov5c5-fcm95t",
+  "KN12_D02": "mx4ov5gc-x201km", "KN12_D03": "mx4ov5kp-zpfwro", "KN12_D04": "mx4ov5ph-7o780y",
+  "KN12_D05": "mx4ov5u9-box21a", "KN12_D06": "mx4ov5yx-afrm8f", "KN12_D07": "mx4ov63n-dt1w94",
+  "KN12_D08": "mx4ov68f-ydog86", "KN12_D09": "mx4ov6dj-a7tdeq", "KN12_Vecs": "mx4ov6kc-a41d1q",
+  "KN12_B00": "mx4ov6pd-kxsq8a", "KN12_B01": "mx4ov6tu-fyr89q", "KN12_B02": "mx4ov6yg-9dg17n",
+  "KN12_B03": "mx4ov73m-6uw7c2", "KN12_B04": "mx4ov786-ew93qp", "KN12_B05": "mx4ov7d2-h8rsnz",
+  "KN12_B06": "mx4ov7ij-tett32", "KN12_B07": "mx4ov7n6-qh6k7g", "KN12_B08": "mx4ov7ru-rwctt9",
+  "KN12_B09": "mx4ov7w7-fv7x1h", "KN12_B10": "mx4ov80p-gaubel", "KN12_B11": "mx4ov859-ax3ish",
+  "KN12_B12": "mx4ov8a0-s48hrz", "KN12_B13": "mx4ov8el-up6b0u", "KN12_B14": "mx4ov8jj-tw8tuw",
+  "KN12_C0": "mx4ov8r2-1hznij", "KN12_C1": "mx4ov8x7-11ishm", "KN12": "mx4ov91w-yit4ci"
+ }
+}
