@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Generate a symmetry-reduced Lean certificate for the 5730-point kissing configuration in R^17
-(Cohn-Li, arXiv:2411.04916, built from the paper's description by build.py).
+(Cohn-Li, arXiv:2411.04916): the rows of the Dimension 17 section of Cohn's dimensions1-24.txt, as written to py/config.json by extract_cohn17.py; generators from py/gens.json.
+Writes the 27 generated Lean files; SymReduce.lean is written by hand.
+Usage: python3 -I gen_ks17.py <output dir>
 Coordinates are scaled by 3; coordinate 16 holds t with real value t*sqrt(2)."""
 import json, sys
 from pathlib import Path
 from collections import deque
+HERE=Path(__file__).resolve().parent  # this py/ folder
 D=17; LIMIT=24000
-cfg=json.load(open('/home/claude/explore_sym_cl/py/config.json')); V=[tuple(v) for v in cfg['V']]; N=len(V)
-G=[(tuple(p),s,e) for p,s,e in json.load(open('/home/claude/explore_sym_cl/py/gens.json'))['gens']]
+cfg=json.load(open(str(HERE/'config.json'))); V=[tuple(v) for v in cfg['V']]; N=len(V)
+G=[(tuple(p),s,e) for p,s,e in json.load(open(str(HERE/'gens.json')))['gens']]
 out=Path(sys.argv[1]); out.mkdir(parents=True,exist_ok=True)
 def act(g,v):
     p,s,e=g; w=[0]*17
@@ -317,7 +320,7 @@ json.dump({'reps':len(reps),'EB':EB,'CB':CB,'PB':PB,'sizes':sizes,'maxword':maxL
 print(sizes)
 
 TOOLCHAIN = "leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679"
-M=open('/home/claude/explore_sym_cl/py/KS17_main_template.lean').read()
+M=open(str(HERE/'KS17_main_template.lean')).read()
 R={}
 R['VALIDV']=" ∧ ".join(f"valid u.p{i} u.m{i}" for i in range(D))
 R['RFLS']=" | ".join("rfl" for i in range(D))

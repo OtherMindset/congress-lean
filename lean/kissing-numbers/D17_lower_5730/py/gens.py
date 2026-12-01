@@ -1,7 +1,9 @@
 import json, random
 from collections import Counter
-cfg=json.load(open('/home/claude/explore_sym_cl/py/config.json')); V=[tuple(v) for v in cfg['V']]; idx={v:i for i,v in enumerate(V)}
-grp=[(tuple(p),s,e) for p,s,e in json.load(open('/home/claude/explore_sym_cl/py/grp.json'))['grp']]
+from pathlib import Path
+HERE=Path(__file__).resolve().parent  # this py/ folder
+cfg=json.load(open(str(HERE/'config.json'))); V=[tuple(v) for v in cfg['V']]; idx={v:i for i,v in enumerate(V)}
+grp=[(tuple(p),s,e) for p,s,e in json.load(open(str(HERE/'grp.json')))['grp']]
 def act(g,v):
     p,s,e=g; w=[0]*17
     for k in range(16): w[p[k]]=v[k]*(-1 if s>>p[k]&1 else 1)
@@ -42,4 +44,4 @@ for k in (2,3,4):
         tot=sum(depth.values()); mx=max(depth.values())
         if best is None or tot<best[0]: best=(tot,mx,k,gs)
     print(k, best[:3] if best else None, flush=True)
-json.dump({'gens':[[list(p),s,e] for p,s,e in best[3]]},open('/home/claude/explore_sym_cl/py/gens.json','w'))
+json.dump({'gens':[[list(p),s,e] for p,s,e in best[3]]},open(str(HERE/'gens.json'),'w'))

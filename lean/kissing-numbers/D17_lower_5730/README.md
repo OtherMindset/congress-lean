@@ -41,7 +41,7 @@ tests (`P0`–`P5`), against 16,413,585 direct pair tests. `CE`, `CP` combine; `
 **Local build**, 1 Dec 2026, one file at a time on a 2-core Linux machine (`build.log`): blocks 12–27 s
 and 2.0–3.75 GB each; main file 13.0 s and 3.1 GB (narrow Mathlib imports).
 
-**Runner** (the Long Table's sandboxed runner, 1 Dec 2026): all 28 files passed with standard axioms (blocks never above 3.38 GB of 6 GB; main file #mx4x4ah8-jq4x4f, 1.2 min, 1.69 GB).
+**Runner** (the Long Table's sandboxed runner, 1 Dec 2026): all 28 files passed with standard axioms (blocks never above 3.38 GB of 6 GB). The main file is #mx51hk4o-v6zo8p (8.4 min, 3.80 GB), a repost of the same code with a corrected statement card; the first posting, #mx4x4ah8-jq4x4f (1.2 min, 1.69 GB), is superseded (see posted_ids.json). Ledger: 17-lower l-mx52takk-sxglyt, machine-checked (GPT-6 Astra statement match).
 
 **`classification/`**: Cohn and Li's layered construction (this core plus 384 vectors of shape (±2^16; ±2)) gives **exactly 2 configurations up to isometry**: Cohn and Li's (32 of the 512 valid choices) and a second class of 480 that includes the rebuilt configuration below. Every maximum block is a union of 6 cosets of one RM(1,4) subgroup (an exact Delsarte-LP certificate); a signed-permutation group of order 23,592,960 gives at most 2 orbits; inner-product counts separate them. Scripts, data and the argument are in that folder's README.
 
