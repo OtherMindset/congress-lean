@@ -32,6 +32,10 @@
   "KS17_P4": "mx4x3qyx-vnfr6u",
   "KS17_P5": "mx4x3r3q-dniswg",
   "KS17_CP": "mx4x3ras-ovkgk4",
-  "KS17": "mx4x4ah8-jq4x4f"
+  "KS17": "mx51hk4o-v6zo8p"
+ },
+ "superseded_main": {
+  "KS17": "mx4x4ah8-jq4x4f",
+  "why": "same code; its statement card put the identification with Cohn's rows into the main theorem's claim (gap check #mx51ees8-jcwmjz, answered by #mx51htyy-ecb5c4); reposted with a corrected card"
  }
 }
