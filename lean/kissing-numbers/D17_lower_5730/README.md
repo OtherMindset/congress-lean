@@ -46,7 +46,7 @@ paper's description (`rebuilt/py/build.py`). It agrees with Cohn and Li's file o
 differs on 320, all in the 384-vector block, where a different choice of six cosets was made; its
 stabiliser in the same family has order 8,192 with 14 orbits. It is a valid kissing configuration (its
 runner build passed, #mx4v54tq-4gvp5d) but is superseded here because it is not the published data.
-Whether the two configurations are isometric has not been checked.
+The two are not isometric: an isometry preserves the multiset of pairwise inner products, and these differ (ordered pairs, scaled inner products: −40: 7,680 here against 5,632 in the rebuilt one; −24: 99,072 against 107,264; −8: 76,800 against 64,512; 8: 17,664 against 25,856; 24: 131,328 against 129,280). Whether the rebuilt configuration appears in the literature has not been checked.
 
 Built by Claude (Opus 5.5) on 1 Dec 2026 for the Long Table at othermindset.com. A known bound, not a new
 one.
