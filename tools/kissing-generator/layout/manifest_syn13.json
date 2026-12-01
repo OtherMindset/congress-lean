@@ -1,0 +1,267 @@
+{
+ "dim": 13,
+ "n": 1154,
+ "prefix": "Syn13",
+ "source_sha256": "a0739598e5dcd346907cd61f1111d7c678d2c2226b6981f15f7e227f83b86c32",
+ "data_files": 14,
+ "data_join_files": 2,
+ "blocks": 28,
+ "combiner_levels": [
+  3
+ ],
+ "pairs_total": 665281,
+ "fanout": 10,
+ "python_exact_pair_tests": 0,
+ "files": [
+  {
+   "name": "Syn13_V",
+   "chars": 755,
+   "imports": 0
+  },
+  {
+   "name": "Syn13_D00",
+   "chars": 22269,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D01",
+   "chars": 22277,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D02",
+   "chars": 22285,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D03",
+   "chars": 22261,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D04",
+   "chars": 22273,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D05",
+   "chars": 22294,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D06",
+   "chars": 22011,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D07",
+   "chars": 22042,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D08",
+   "chars": 22013,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D09",
+   "chars": 22045,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D10",
+   "chars": 21975,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D11",
+   "chars": 21998,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D12",
+   "chars": 21995,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_D13",
+   "chars": 22026,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_E0",
+   "chars": 555,
+   "imports": 7
+  },
+  {
+   "name": "Syn13_E1",
+   "chars": 561,
+   "imports": 7
+  },
+  {
+   "name": "Syn13_Vecs",
+   "chars": 3227,
+   "imports": 2
+  },
+  {
+   "name": "Syn13_B00",
+   "chars": 306,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B01",
+   "chars": 308,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B02",
+   "chars": 308,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B03",
+   "chars": 308,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B04",
+   "chars": 309,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B05",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B06",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B07",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B08",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B09",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B10",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B11",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B12",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B13",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B14",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B15",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B16",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B17",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B18",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B19",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B20",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B21",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B22",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B23",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B24",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B25",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B26",
+   "chars": 311,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_B27",
+   "chars": 302,
+   "imports": 1
+  },
+  {
+   "name": "Syn13_C0",
+   "chars": 1049,
+   "imports": 10
+  },
+  {
+   "name": "Syn13_C1",
+   "chars": 977,
+   "imports": 9
+  },
+  {
+   "name": "Syn13_C2",
+   "chars": 937,
+   "imports": 9
+  },
+  {
+   "name": "Syn13",
+   "chars": 8934,
+   "imports": 4
+  }
+ ]
+}
