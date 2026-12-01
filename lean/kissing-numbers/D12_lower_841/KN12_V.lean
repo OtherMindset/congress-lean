@@ -9,4 +9,8 @@ structure V where
   (p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 : Nat)
   (k : Nat)
 
+/-- The record keeps its exponent (a theorem, so that the file builds as a computation at the table). -/
+theorem k_mk (p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 k : Nat) :
+    (V.mk p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 m0 m1 m2 m3 m4 m5 m6 m7 m8 m9 m10 m11 k).k = k := rfl
+
 end KN12
