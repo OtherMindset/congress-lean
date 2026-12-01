@@ -1,32 +1,31 @@
+RESULT SymReduce rc=0 time=8.2s peakRSS=1581MB
 'SymReduce.sym_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
-RESULT SymReduce rc=0 time=2.1s peakRSS=1576MB chars=1979
-RESULT KS17_V rc=0 time=1.7s peakRSS=800MB chars=9151
-RESULT KS17_D0 rc=0 time=2.1s peakRSS=800MB chars=15349
-RESULT KS17_D1 rc=0 time=1.8s peakRSS=800MB chars=17932
-RESULT KS17_D2 rc=0 time=1.9s peakRSS=800MB chars=18672
-RESULT KS17_D3 rc=0 time=1.8s peakRSS=800MB chars=18660
-RESULT KS17_D4 rc=0 time=1.9s peakRSS=800MB chars=19304
-RESULT KS17_D5 rc=0 time=1.8s peakRSS=800MB chars=19286
-RESULT KS17_D6 rc=0 time=1.9s peakRSS=800MB chars=19929
-RESULT KS17_D7 rc=0 time=1.8s peakRSS=800MB chars=20643
-RESULT KS17_T rc=0 time=1.4s peakRSS=800MB chars=1631
-RESULT KS17_K rc=0 time=4.2s peakRSS=955MB chars=270
-RESULT KS17_E0 rc=0 time=32.1s peakRSS=3470MB chars=244
-RESULT KS17_E1 rc=0 time=31.9s peakRSS=3599MB chars=250
-RESULT KS17_E2 rc=0 time=31.5s peakRSS=3659MB chars=254
-RESULT KS17_C0 rc=0 time=29.5s peakRSS=3571MB chars=222
-RESULT KS17_C1 rc=0 time=30.2s peakRSS=3643MB chars=228
-RESULT KS17_C2 rc=0 time=30.3s peakRSS=3753MB chars=228
-RESULT KS17_C3 rc=0 time=29.8s peakRSS=3754MB chars=232
-RESULT KS17_P0 rc=0 time=21.3s peakRSS=2962MB chars=211
-RESULT KS17_P1 rc=0 time=22.8s peakRSS=3031MB chars=215
-RESULT KS17_P2 rc=0 time=23.3s peakRSS=3094MB chars=217
-RESULT KS17_P3 rc=0 time=24.3s peakRSS=3165MB chars=217
-RESULT KS17_P4 rc=0 time=25.4s peakRSS=3228MB chars=217
-RESULT KS17_P5 rc=0 time=25.5s peakRSS=3274MB chars=222
-RESULT KS17_CE rc=0 time=1.2s peakRSS=798MB chars=878
-RESULT KS17_CP rc=0 time=1.3s peakRSS=798MB chars=696
+RESULT KS17_V rc=0 time=1.5s peakRSS=801MB
+RESULT KS17_D0 rc=0 time=1.5s peakRSS=802MB
+RESULT KS17_D1 rc=0 time=1.6s peakRSS=802MB
+RESULT KS17_D2 rc=0 time=1.4s peakRSS=802MB
+RESULT KS17_D3 rc=0 time=1.5s peakRSS=802MB
+RESULT KS17_D4 rc=0 time=1.4s peakRSS=802MB
+RESULT KS17_D5 rc=0 time=1.5s peakRSS=802MB
+RESULT KS17_D6 rc=0 time=1.4s peakRSS=802MB
+RESULT KS17_D7 rc=0 time=1.4s peakRSS=802MB
+RESULT KS17_T rc=0 time=1.1s peakRSS=802MB
+RESULT KS17_K rc=0 time=3.4s peakRSS=955MB
+RESULT KS17_E0 rc=0 time=25.4s peakRSS=3488MB
+RESULT KS17_E1 rc=0 time=25.6s peakRSS=3611MB
+RESULT KS17_E2 rc=0 time=25.5s peakRSS=3666MB
+RESULT KS17_C0 rc=0 time=25.9s peakRSS=3577MB
+RESULT KS17_C1 rc=0 time=26.1s peakRSS=3644MB
+RESULT KS17_C2 rc=0 time=26.6s peakRSS=3752MB
+RESULT KS17_C3 rc=0 time=26.7s peakRSS=3754MB
+RESULT KS17_P0 rc=0 time=12.3s peakRSS=2006MB
+RESULT KS17_P1 rc=0 time=15.6s peakRSS=2076MB
+RESULT KS17_P2 rc=0 time=15.9s peakRSS=2141MB
+RESULT KS17_P3 rc=0 time=14.9s peakRSS=2214MB
+RESULT KS17_P4 rc=0 time=15.6s peakRSS=2273MB
+RESULT KS17_P5 rc=0 time=16.3s peakRSS=2329MB
+RESULT KS17_CE rc=0 time=1.2s peakRSS=802MB
+RESULT KS17_CP rc=0 time=1.1s peakRSS=802MB
+RESULT KS17 rc=0 time=13.0s peakRSS=3086MB
 'KS17.tau17_ge_5730' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SymReduce.sym_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
-RESULT KS17 rc=0 time=8.7s peakRSS=3036MB chars=20289
-DONE

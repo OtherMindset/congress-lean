@@ -1,15 +1,16 @@
 /-
 Kissing configuration in R^17 with 5730 points, symmetry-reduced kernel certificate: the theorem in
-EuclideanSpace R (Fin 17). The configuration is the construction of Cohn and Li (arXiv:2411.04916),
-rebuilt from the paper's description (py/build.py), not read from their published data file, so no
-lemma ties it to that file; the theorem stands for this configuration whatever its source. Known bound.
+EuclideanSpace R (Fin 17). The vectors are those of Cohn and Li (arXiv:2411.04916) as published in the
+"Dimension: 17" section of dimensions1-24.txt in H. Cohn's data set (DSpace at MIT, hdl 1721.1/153312;
+file SHA-256 81733b15cbbb82eb73090afb80ce038a482e0e728c16d8472faa95ac4ffbee7c), whose integer rows,
+with inner-product coefficients 1 (x16) and 2, are the records here (py/config.json). Known bound.
 
 A record u stands for the vector with coordinates (p_i - m_i) / 3 for i < 16 and
 (p_16 - m_16) sqrt 2 / 3 for i = 16 (`fileVec`). The kernel checked (decide +kernel, KS17_K, _E*, _C*,
 _P*): the 5730 node keys are strictly increasing; every node's vector `dec key` equals a word in four
-signed-permutation generators applied to one of 14 orbit representatives; every vector's images
+signed-permutation generators applied to one of 7 orbit representatives; every vector's images
 under the four generators have keys in the tree; the representatives lie in the tree; and each
-representative passes the pair test with each of the 5730 vectors (80,220 tests). `SymReduce.sym_reduce`
+representative passes the pair test with each of the 5730 vectors (40,110 tests). `SymReduce.sym_reduce`
 turns this into the pair test for all pairs.
 Toolchain: leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.
 -/
@@ -102,7 +103,7 @@ theorem g1_inj : Function.Injective g1 :=
 
 theorem g1_valid (u : V) (h : validV u) : validV (g1 u) := by
   obtain ⟨h0, h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, h11, h12, h13, h14, h15, h16⟩ := h
-  exact ⟨valid_swap h8, valid_swap h9, h10, valid_swap h11, valid_swap h12, valid_swap h13, h14, valid_swap h15, h4, valid_swap h5, h6, h7, valid_swap h0, h1, valid_swap h2, valid_swap h3, h16⟩
+  exact ⟨h6, h10, valid_swap h2, valid_swap h14, h5, h9, h1, h13, valid_swap h4, valid_swap h8, valid_swap h0, valid_swap h12, valid_swap h7, valid_swap h11, h3, h15, valid_swap h16⟩
 
 theorem g2_P (u v : V) : dotP (g2 u) (g2 v) = dotP u v := by simp only [dotP, g2]; ring
 
@@ -113,7 +114,7 @@ theorem g2_inj : Function.Injective g2 :=
 
 theorem g2_valid (u : V) (h : validV u) : validV (g2 u) := by
   obtain ⟨h0, h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, h11, h12, h13, h14, h15, h16⟩ := h
-  exact ⟨h0, valid_swap h4, valid_swap h12, h8, h1, valid_swap h5, valid_swap h13, h9, h3, valid_swap h7, h15, valid_swap h11, h2, valid_swap h6, h14, valid_swap h10, valid_swap h16⟩
+  exact ⟨h9, valid_swap h11, h10, h8, h13, valid_swap h15, valid_swap h14, valid_swap h12, valid_swap h5, h7, h6, h4, h1, valid_swap h3, h2, h0, h16⟩
 
 theorem g3_P (u v : V) : dotP (g3 u) (g3 v) = dotP u v := by simp only [dotP, g3]; ring
 
@@ -124,7 +125,7 @@ theorem g3_inj : Function.Injective g3 :=
 
 theorem g3_valid (u : V) (h : validV u) : validV (g3 u) := by
   obtain ⟨h0, h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, h11, h12, h13, h14, h15, h16⟩ := h
-  exact ⟨valid_swap h6, h2, h14, valid_swap h10, h7, valid_swap h3, h15, valid_swap h11, valid_swap h4, valid_swap h0, valid_swap h12, valid_swap h8, h5, h1, valid_swap h13, valid_swap h9, valid_swap h16⟩
+  exact ⟨h3, h1, h2, h0, h11, valid_swap h9, h10, valid_swap h8, valid_swap h15, valid_swap h13, valid_swap h14, valid_swap h12, valid_swap h7, h5, valid_swap h6, h4, valid_swap h16⟩
 
 theorem g4_P (u v : V) : dotP (g4 u) (g4 v) = dotP u v := by simp only [dotP, g4]; ring
 
@@ -135,7 +136,7 @@ theorem g4_inj : Function.Injective g4 :=
 
 theorem g4_valid (u : V) (h : validV u) : validV (g4 u) := by
   obtain ⟨h0, h1, h2, h3, h4, h5, h6, h7, h8, h9, h10, h11, h12, h13, h14, h15, h16⟩ := h
-  exact ⟨valid_swap h1, valid_swap h0, valid_swap h2, valid_swap h3, valid_swap h5, valid_swap h4, h6, h7, h13, valid_swap h12, valid_swap h14, h15, h9, valid_swap h8, h10, valid_swap h11, valid_swap h16⟩
+  exact ⟨h5, valid_swap h13, valid_swap h9, valid_swap h1, h6, valid_swap h14, valid_swap h10, valid_swap h2, h4, valid_swap h12, valid_swap h8, valid_swap h0, valid_swap h7, h15, h11, h3, valid_swap h16⟩
 
 
 theorem gen_P (k : Nat) (u v : V) : dotP (gen k u) (gen k v) = dotP u v := by

@@ -1,6 +1,6 @@
 import itertools, json
 from collections import Counter
-cfg=json.load(open('/home/claude/explore_sym/py/config.json')); V=[tuple(v) for v in cfg['V']]; Vs=set(V)
+cfg=json.load(open('/home/claude/explore_sym_cl/py/config.json')); V=[tuple(v) for v in cfg['V']]; Vs=set(V)
 pc=lambda x: bin(x).count('1')
 # G: row perms, col perms, transpose acting on index 4r+c
 perms=[]
@@ -49,4 +49,4 @@ for v in V:
     if v in seen: continue
     o={act(g,v) for g in grp}; seen|=o; orbs.append((v,len(o)))
 print('orbits',len(orbs),sorted(Counter(l for _,l in orbs).items()))
-json.dump({'grp':[[list(p),s,e] for p,s,e in grp]},open('/home/claude/explore_sym/py/grp.json','w'))
+json.dump({'grp':[[list(p),s,e] for p,s,e in grp]},open('/home/claude/explore_sym_cl/py/grp.json','w'))

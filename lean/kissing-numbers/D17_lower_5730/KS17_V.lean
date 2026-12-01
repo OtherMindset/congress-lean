@@ -55,15 +55,15 @@ def nrm (u : V) : Nat := dotP u u
 /-- The pair test for x.y = P - M: P <= M, or 4 (P - M)^2 <= n1 n2. -/
 def okP (P M n₁ n₂ : Nat) : Bool := decide (P ≤ M) || decide (4 * ((P - M) * (P - M)) ≤ n₁ * n₂)
 
-def g1 (u : V) : V := ⟨u.m8, u.m9, u.p10, u.m11, u.m12, u.m13, u.p14, u.m15, u.p4, u.m5, u.p6, u.p7, u.m0, u.p1, u.m2, u.m3, u.p16, u.p8, u.p9, u.m10, u.p11, u.p12, u.p13, u.m14, u.p15, u.m4, u.p5, u.m6, u.m7, u.p0, u.m1, u.p2, u.p3, u.m16⟩
-def g2 (u : V) : V := ⟨u.p0, u.m4, u.m12, u.p8, u.p1, u.m5, u.m13, u.p9, u.p3, u.m7, u.p15, u.m11, u.p2, u.m6, u.p14, u.m10, u.m16, u.m0, u.p4, u.p12, u.m8, u.m1, u.p5, u.p13, u.m9, u.m3, u.p7, u.m15, u.p11, u.m2, u.p6, u.m14, u.p10, u.p16⟩
-def g3 (u : V) : V := ⟨u.m6, u.p2, u.p14, u.m10, u.p7, u.m3, u.p15, u.m11, u.m4, u.m0, u.m12, u.m8, u.p5, u.p1, u.m13, u.m9, u.m16, u.p6, u.m2, u.m14, u.p10, u.m7, u.p3, u.m15, u.p11, u.p4, u.p0, u.p12, u.p8, u.m5, u.m1, u.p13, u.p9, u.p16⟩
-def g4 (u : V) : V := ⟨u.m1, u.m0, u.m2, u.m3, u.m5, u.m4, u.p6, u.p7, u.p13, u.m12, u.m14, u.p15, u.p9, u.m8, u.p10, u.m11, u.m16, u.p1, u.p0, u.p2, u.p3, u.p5, u.p4, u.m6, u.m7, u.m13, u.p12, u.p14, u.m15, u.m9, u.p8, u.m10, u.p11, u.p16⟩
+def g1 (u : V) : V := ⟨u.p6, u.p10, u.m2, u.m14, u.p5, u.p9, u.p1, u.p13, u.m4, u.m8, u.m0, u.m12, u.m7, u.m11, u.p3, u.p15, u.m16, u.m6, u.m10, u.p2, u.p14, u.m5, u.m9, u.m1, u.m13, u.p4, u.p8, u.p0, u.p12, u.p7, u.p11, u.m3, u.m15, u.p16⟩
+def g2 (u : V) : V := ⟨u.p9, u.m11, u.p10, u.p8, u.p13, u.m15, u.m14, u.m12, u.m5, u.p7, u.p6, u.p4, u.p1, u.m3, u.p2, u.p0, u.p16, u.m9, u.p11, u.m10, u.m8, u.m13, u.p15, u.p14, u.p12, u.p5, u.m7, u.m6, u.m4, u.m1, u.p3, u.m2, u.m0, u.m16⟩
+def g3 (u : V) : V := ⟨u.p3, u.p1, u.p2, u.p0, u.p11, u.m9, u.p10, u.m8, u.m15, u.m13, u.m14, u.m12, u.m7, u.p5, u.m6, u.p4, u.m16, u.m3, u.m1, u.m2, u.m0, u.m11, u.p9, u.m10, u.p8, u.p15, u.p13, u.p14, u.p12, u.p7, u.m5, u.p6, u.m4, u.p16⟩
+def g4 (u : V) : V := ⟨u.p5, u.m13, u.m9, u.m1, u.p6, u.m14, u.m10, u.m2, u.p4, u.m12, u.m8, u.m0, u.m7, u.p15, u.p11, u.p3, u.m16, u.m5, u.p13, u.p9, u.p1, u.m6, u.p14, u.p10, u.p2, u.m4, u.p12, u.p8, u.p0, u.p7, u.m15, u.m11, u.m3, u.p16⟩
 
-def h1 (u : V) : V := ⟨u.m12, u.p13, u.m14, u.m15, u.p8, u.m9, u.p10, u.p11, u.m0, u.m1, u.p2, u.m3, u.m4, u.m5, u.p6, u.m7, u.p16, u.p12, u.m13, u.p14, u.p15, u.m8, u.p9, u.m10, u.m11, u.p0, u.p1, u.m2, u.p3, u.p4, u.p5, u.m6, u.p7, u.m16⟩
-def h2 (u : V) : V := ⟨u.p0, u.p4, u.p12, u.p8, u.m1, u.m5, u.m13, u.m9, u.p3, u.p7, u.m15, u.m11, u.m2, u.m6, u.p14, u.p10, u.m16, u.m0, u.m4, u.m12, u.m8, u.p1, u.p5, u.p13, u.p9, u.m3, u.m7, u.p15, u.p11, u.p2, u.p6, u.m14, u.m10, u.p16⟩
-def h3 (u : V) : V := ⟨u.m9, u.p13, u.p1, u.m5, u.m8, u.p12, u.m0, u.p4, u.m11, u.m15, u.m3, u.m7, u.m10, u.m14, u.p2, u.p6, u.m16, u.p9, u.m13, u.m1, u.p5, u.p8, u.m12, u.p0, u.m4, u.p11, u.p15, u.p3, u.p7, u.p10, u.p14, u.m2, u.m6, u.p16⟩
-def h4 (u : V) : V := ⟨u.m1, u.m0, u.m2, u.m3, u.m5, u.m4, u.p6, u.p7, u.m13, u.p12, u.p14, u.m15, u.m9, u.p8, u.m10, u.p11, u.m16, u.p1, u.p0, u.p2, u.p3, u.p5, u.p4, u.m6, u.m7, u.p13, u.m12, u.m14, u.p15, u.p9, u.m8, u.p10, u.m11, u.p16⟩
+def h1 (u : V) : V := ⟨u.m10, u.p6, u.m2, u.p14, u.m8, u.p4, u.p0, u.m12, u.m9, u.p5, u.p1, u.m13, u.m11, u.p7, u.m3, u.p15, u.m16, u.p10, u.m6, u.p2, u.m14, u.p8, u.m4, u.m0, u.p12, u.p9, u.m5, u.m1, u.p13, u.p11, u.m7, u.p3, u.m15, u.p16⟩
+def h2 (u : V) : V := ⟨u.p15, u.p12, u.p14, u.m13, u.p11, u.m8, u.p10, u.p9, u.p3, u.p0, u.p2, u.m1, u.m7, u.p4, u.m6, u.m5, u.p16, u.m15, u.m12, u.m14, u.p13, u.m11, u.p8, u.m10, u.m9, u.m3, u.m0, u.m2, u.p1, u.p7, u.m4, u.p6, u.p5, u.m16⟩
+def h3 (u : V) : V := ⟨u.p3, u.p1, u.p2, u.p0, u.p15, u.p13, u.m14, u.m12, u.m7, u.m5, u.p6, u.p4, u.m11, u.m9, u.m10, u.m8, u.m16, u.m3, u.m1, u.m2, u.m0, u.m15, u.m13, u.p14, u.p12, u.p7, u.p5, u.m6, u.m4, u.p11, u.p9, u.p10, u.p8, u.p16⟩
+def h4 (u : V) : V := ⟨u.m11, u.m3, u.m7, u.p15, u.p8, u.p0, u.p4, u.m12, u.m10, u.m2, u.m6, u.p14, u.m9, u.m1, u.m5, u.p13, u.m16, u.p11, u.p3, u.p7, u.m15, u.m8, u.m0, u.m4, u.p12, u.p10, u.p2, u.p6, u.m14, u.p9, u.p1, u.p5, u.m13, u.p16⟩
 
 /-- The generators; `gen 0` and `gen k` for k > 4 are the identity. -/
 def gen : Nat → V → V
@@ -159,14 +159,14 @@ def incr : List Nat → Bool
   | a :: b :: l => Nat.blt a b && incr (b :: l)
   | _ => true
 
-/-- Orbit representatives 0..3. -/
-def reps0 : List V := [⟨6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨6,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨6,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨6,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩]
-/-- Orbit representatives 4..7. -/
-def reps1 : List V := [⟨6,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0⟩, ⟨3,3,3,3,0,0,0,0,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0⟩, ⟨0,0,3,3,0,0,3,3,3,3,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0⟩]
-/-- Orbit representatives 8..10. -/
-def reps2 : List V := [⟨0,0,3,3,3,3,0,0,0,0,3,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0⟩, ⟨0,3,0,3,3,0,3,0,0,3,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0⟩, ⟨0,3,3,3,3,0,0,0,3,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0⟩]
-/-- Orbit representatives 11..13. -/
-def reps3 : List V := [⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨0,0,2,2,2,0,0,2,0,2,0,2,2,2,2,2,2,2,2,0,0,0,2,2,0,2,0,2,0,0,0,0,0,0⟩]
+/-- Orbit representatives 0..1. -/
+def reps0 : List V := [⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0⟩, ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0⟩]
+/-- Orbit representatives 2..3. -/
+def reps1 : List V := [⟨0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,3,3,3,3,3,3,3,0,0,0,0,0,0,0,0,0,0⟩, ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,3,3,0,0,0,0,3,0,0,0,3,0,0,0,0,3⟩]
+/-- Orbit representatives 4..5. -/
+def reps2 : List V := [⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,3,3,0,0,3,3,0,0,0,0,3,3,0,0,3,0,0⟩, ⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0⟩]
+/-- Orbit representatives 6..6. -/
+def reps3 : List V := [⟨0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6⟩]
 
 def reps : List V := reps0 ++ reps1 ++ reps2 ++ reps3
 

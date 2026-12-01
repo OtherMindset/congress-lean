@@ -1,13 +1,16 @@
 /-
-Kissing configuration in R^17 with 5730 points (Cohn-Li, arXiv:2411.04916), symmetry-reduced
-kernel certificate: the theorem in EuclideanSpace R (Fin 17).
+Kissing configuration in R^17 with 5730 points, symmetry-reduced kernel certificate: the theorem in
+EuclideanSpace R (Fin 17). The vectors are those of Cohn and Li (arXiv:2411.04916) as published in the
+"Dimension: 17" section of dimensions1-24.txt in H. Cohn's data set (DSpace at MIT, hdl 1721.1/153312;
+file SHA-256 81733b15cbbb82eb73090afb80ce038a482e0e728c16d8472faa95ac4ffbee7c), whose integer rows,
+with inner-product coefficients 1 (x16) and 2, are the records here (py/config.json). Known bound.
 
 A record u stands for the vector with coordinates (p_i - m_i) / 3 for i < 16 and
 (p_16 - m_16) sqrt 2 / 3 for i = 16 (`fileVec`). The kernel checked (decide +kernel, KS17_K, _E*, _C*,
 _P*): the 5730 node keys are strictly increasing; every node's vector `dec key` equals a word in four
-signed-permutation generators applied to one of 14 orbit representatives; every vector's images
+signed-permutation generators applied to one of 7 orbit representatives; every vector's images
 under the four generators have keys in the tree; the representatives lie in the tree; and each
-representative passes the pair test with each of the 5730 vectors (80,220 tests). `SymReduce.sym_reduce`
+representative passes the pair test with each of the 5730 vectors (40,110 tests). `SymReduce.sym_reduce`
 turns this into the pair test for all pairs.
 Toolchain: @TOOLCHAIN@.
 -/

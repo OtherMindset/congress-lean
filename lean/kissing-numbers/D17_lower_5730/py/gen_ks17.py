@@ -6,8 +6,8 @@ import json, sys
 from pathlib import Path
 from collections import deque
 D=17; LIMIT=24000
-cfg=json.load(open('/home/claude/explore_sym/py/config.json')); V=[tuple(v) for v in cfg['V']]; N=len(V)
-G=[(tuple(p),s,e) for p,s,e in json.load(open('/home/claude/explore_sym/py/gens.json'))['gens']]
+cfg=json.load(open('/home/claude/explore_sym_cl/py/config.json')); V=[tuple(v) for v in cfg['V']]; N=len(V)
+G=[(tuple(p),s,e) for p,s,e in json.load(open('/home/claude/explore_sym_cl/py/gens.json'))['gens']]
 out=Path(sys.argv[1]); out.mkdir(parents=True,exist_ok=True)
 def act(g,v):
     p,s,e=g; w=[0]*17
@@ -317,7 +317,7 @@ json.dump({'reps':len(reps),'EB':EB,'CB':CB,'PB':PB,'sizes':sizes,'maxword':maxL
 print(sizes)
 
 TOOLCHAIN = "leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679"
-M=open('/home/claude/explore_sym/py/KS17_main_template.lean').read()
+M=open('/home/claude/explore_sym_cl/py/KS17_main_template.lean').read()
 R={}
 R['VALIDV']=" ∧ ".join(f"valid u.p{i} u.m{i}" for i in range(D))
 R['RFLS']=" | ".join("rfl" for i in range(D))
