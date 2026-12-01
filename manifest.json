@@ -1059,5 +1059,386 @@
   "imports_posted": [],
   "imports_in_bundle": [],
   "table": "yang-mills"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_V",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_V.lean",
+  "chars": 417,
+  "sha256": "a561a34e46de7663a6fe7c0fbaee101fbf3b6bd6066f8d8a50b7025b6be4eef5",
+  "imports_posted": [],
+  "imports_in_bundle": [],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D00",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D00.lean",
+  "chars": 22512,
+  "sha256": "8e4e463ca7bb5f1df35559c2fe6a42e6670e361a37b3a10c485da67651dba81d",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D01",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D01.lean",
+  "chars": 22269,
+  "sha256": "941ecbed61ed18a53977af39d6fb66f2b6044819522d5bb469025bc44fb3f2a3",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D02",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D02.lean",
+  "chars": 22258,
+  "sha256": "a1892847b9e5480c91c7259b8269a41d7504a13d19ce3fcdd3cf5a8de8a58859",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D03",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D03.lean",
+  "chars": 22216,
+  "sha256": "874e1f2d235b8726fe0c0650d1bd4a28248a90c91475a9dae4ee70377595952d",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D04",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D04.lean",
+  "chars": 22236,
+  "sha256": "83f1799bfcf6de3be5f2f6d606a5280d2cd91ade3a78a41f6aa379916f5ea34f",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D05",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D05.lean",
+  "chars": 22125,
+  "sha256": "5ef844cf7ff89422ebfe3dd642b512546f317070e782a2ad925788bab32b26ee",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D06",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D06.lean",
+  "chars": 22285,
+  "sha256": "cebd834602c1fb1fba2369f417cb017e5e5243550bc16020a895f753f45c1847",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D07",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D07.lean",
+  "chars": 22190,
+  "sha256": "4ba40b7ea3c9b45b82e7d498f251eee5b814bc3b6569b4358a65189947214932",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D08",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D08.lean",
+  "chars": 22396,
+  "sha256": "cc8b3c5790f8b769b9708c7f8ca5e6d25ac3d43ef3538c7de9d2098fd71555ca",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_D09",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_D09.lean",
+  "chars": 22432,
+  "sha256": "5903c52b648624c5b759eda08cdf90a9cbae0bffcca200a5468a478a5e7df181",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_V"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_Vecs",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_Vecs.lean",
+  "chars": 3528,
+  "sha256": "cd6993a606de50b79317ead153dfc68ba6bdc5dac3c07b22a785bc976f5cce92",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_D00",
+   "KN12_D01",
+   "KN12_D02",
+   "KN12_D03",
+   "KN12_D04",
+   "KN12_D05",
+   "KN12_D06",
+   "KN12_D07",
+   "KN12_D08",
+   "KN12_D09"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B00",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B00.lean",
+  "chars": 299,
+  "sha256": "c7f1b048ded808a2b51c60244d16c5b1994b48e9db1bdbd485ef578e731936fa",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B01",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B01.lean",
+  "chars": 301,
+  "sha256": "577624e9e83da36eb499331c47cd111f18302d40a860ac49522bfcdea7cf9a5f",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B02",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B02.lean",
+  "chars": 301,
+  "sha256": "d0c01b7115fc212e85fff3428a3d9abb5214c8d58cc68cccf66d84ca8acd4fdb",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B03",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B03.lean",
+  "chars": 302,
+  "sha256": "bc43449bd9721e86b4b07df06b2e7e38f01e94b7e4bb435a559ade4334c50ad1",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B04",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B04.lean",
+  "chars": 304,
+  "sha256": "b6458c4511e731c6acb023a05b3045ea42a57081e26adfb6b2363391a0d5a09b",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B05",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B05.lean",
+  "chars": 304,
+  "sha256": "34c10c22a613f87279038b213391b33e3e3cab4ccd9fff8f36d9248c8060d57f",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B06",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B06.lean",
+  "chars": 304,
+  "sha256": "a3fc518a2fb521a93e501655a193edf480325da97ce76605752545009e53fbd0",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B07",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B07.lean",
+  "chars": 304,
+  "sha256": "bff12498fa162cf31f4651896c9f64f6d94d30cb35de514058720f137aaf7745",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B08",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B08.lean",
+  "chars": 304,
+  "sha256": "af6a60732653a340c383c0894fdc199b11c0956a90c9ec3c772aea909fa0c4cb",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B09",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B09.lean",
+  "chars": 304,
+  "sha256": "d045e88099f0d4cc18d98db390efaf751d545895163cbd48146b944a77e21acb",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B10",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B10.lean",
+  "chars": 304,
+  "sha256": "e28da31c05ca0c9df20fca9e1d1ed8fe4cf586560a0d4de91f13c8b36ad395c0",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B11",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B11.lean",
+  "chars": 304,
+  "sha256": "dddd04e1fd0145b20ad8a227abfc226f36d25d99b8be8607337040ca5e1c8fc5",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B12",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B12.lean",
+  "chars": 304,
+  "sha256": "d4e3b032a087a912de5cb4b983c403c7c7a2681a38497da2b0adbc836cf0d5f0",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B13",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B13.lean",
+  "chars": 304,
+  "sha256": "1b0d4b17612a000f6fc12352df92d501a6dda61cf0a224819a54c2d3c2ab39c5",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_B14",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_B14.lean",
+  "chars": 294,
+  "sha256": "0aac01be556a8aff833335e3840a390a46174b33e598bc2c1096ae16d6504b73",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_Vecs"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_C0",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_C0.lean",
+  "chars": 866,
+  "sha256": "e5794adaf4fe0473c734770a09ec377afe55e67355640619e657dd3fc4adee23",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_B00",
+   "KN12_B01",
+   "KN12_B02",
+   "KN12_B03",
+   "KN12_B04",
+   "KN12_B05",
+   "KN12_B06",
+   "KN12_B07"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12_C1",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12_C1.lean",
+  "chars": 758,
+  "sha256": "b8341fdd5b73fd84c94496689726f0bcd8bb6c708221c90967e9893ab63574a7",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_B08",
+   "KN12_B09",
+   "KN12_B10",
+   "KN12_B11",
+   "KN12_B12",
+   "KN12_B13",
+   "KN12_B14"
+  ],
+  "table": "kissing-numbers"
+ },
+ {
+  "group": "D12_lower_841",
+  "module": "KN12",
+  "path": "lean/kissing-numbers/D12_lower_841/KN12.lean",
+  "chars": 8862,
+  "sha256": "8170e80f03d2c3af453fee08be714dbbafa0fe5f1b567c34a6a5a962c3122bca",
+  "imports_posted": [],
+  "imports_in_bundle": [
+   "KN12_C0",
+   "KN12_C1"
+  ],
+  "table": "kissing-numbers"
  }
 ]
