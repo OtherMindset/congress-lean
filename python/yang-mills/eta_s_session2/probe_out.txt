@@ -1,0 +1,9 @@
+nodes 344 | node at 5/10/20: True
+main R6-NLO (Altenkort, w0=10)     [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v1 band x1.5                       [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v2 slopes x2                       [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v4 w0=20                           [min, max] eta/T^3 = [0.918, 1207.1065, 'PASS-level']
+v5 DSZ data                        [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v6 contact constant c >= 0         [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v7 below w0: lambda >= 0 only      [min, max] eta/T^3 = ['infeasible', 'infeasible', 'not > 0']
+v3 w0=5: not run (needs numerical phi_T^eta between 5 and 10 T)
